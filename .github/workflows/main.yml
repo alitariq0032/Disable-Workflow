@@ -1,13 +1,12 @@
 name: Disable Workflow Video
 
 on:
-   push:
-      branches: [ main ]
-
+  push:
+    branches:
+      - main
 jobs:
-   disable:
-     runs-on: ubuntu-latest
-
-     steps:
-        - name: Ali
+  disable:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ali
         run: echo "Disable Workflow Video DevOps"
